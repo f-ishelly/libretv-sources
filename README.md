@@ -2,6 +2,12 @@
 
 [LibreTV](https://github.com/LibreTV-Team/LibreTV) 自用点播源列表,见 `libretv-sources.json`(共 15 个源)。
 
+## Raw 地址
+
+```
+https://raw.githubusercontent.com/f-ishelly/libretv-sources/main/libretv-sources.json
+```
+
 ## 代理说明
 
 LibreTV 部署在飞牛 NAS 上,NAS 本身不走代理。2026-12-05 在 NAS 直连(联通出口)下测试各源列表接口,部分源无法访问或很不稳定,需要通过 OpenClash 走代理。
